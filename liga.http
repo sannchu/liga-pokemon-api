@@ -1,0 +1,26 @@
+### Listar entrenadores
+GET http://localhost:8080/api/v1/entrenadores
+
+### Consultar un entrenador (reto 1)
+GET http://localhost:8080/api/v1/entrenadores/1
+
+### Entrenador que no existe (500 de momento)
+GET http://localhost:8080/api/v1/entrenadores/999
+
+### Pokémon de un entrenador (reto 2)
+GET http://localhost:8080/api/v1/entrenadores/1/pokemon
+
+### Pokémon de Hugo (sin Pokémon: lista vacía)
+GET http://localhost:8080/api/v1/entrenadores/4/pokemon
+
+### Pokémon de un entrenador que no existe (500 de momento)
+GET http://localhost:8080/api/v1/entrenadores/999/pokemon
+
+### Listar Pokémon
+GET http://localhost:8080/api/v1/pokemon
+
+### Consultar un Pokémon
+GET http://localhost:8080/api/v1/pokemon/1
+
+### Pokémon que no existe
+GET http://localhost:8080/api/v1/pokemon/999
